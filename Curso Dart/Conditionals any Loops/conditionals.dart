@@ -1,5 +1,3 @@
-//Estruturas Condicionais 
-
 void main(List<String> arguments){
 	var prova1 = 10;
 	var prova2 = 5;
@@ -13,4 +11,4 @@ void main(List<String> arguments){
 	print((prova1 >= 7) && (prova2 >= 7));
 	print((prova1 == 10) || (prova2 == 10));
 
-}
+};
