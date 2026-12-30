@@ -1,5 +1,3 @@
-//Laço de Repetição DO_While
-
 import 'dart:convert';
 import 'dart:io';
 
@@ -17,4 +15,4 @@ void main(List<String> arguments){
 		}
 	}while(option != "S");
 	print(accumulator);
-}
+};
