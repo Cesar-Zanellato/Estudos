@@ -1,5 +1,3 @@
-//Tipos de Dados Dinamico
-
 void main(List<String> arguments){
 dynamic var1 = "ABC";
 print(var1);
@@ -13,5 +11,4 @@ var1 = DateTime(2022, 01, 02);
 print(var1);
 var1 = [10, true, "A"];
 print(var1);
-
-}
+};
