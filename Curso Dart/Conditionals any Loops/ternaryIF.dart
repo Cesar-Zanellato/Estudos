@@ -1,5 +1,3 @@
-//Condicional IF Ternario
-
 void main(List<String> arguments){
 	var prova1 = 9;
 	var prova2 = 5;
@@ -16,4 +14,4 @@ void main(List<String> arguments){
 	var resultado = (prova1 >= 7) ? "O aluno passou" : "O aluno reprovou";
 
 	print(resultado);
-}
+};
