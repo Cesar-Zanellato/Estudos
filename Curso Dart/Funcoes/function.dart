@@ -1,5 +1,3 @@
-//basico das funcoes
-
 void main(List<String> arguments){
 	printHelloWorld();
 
