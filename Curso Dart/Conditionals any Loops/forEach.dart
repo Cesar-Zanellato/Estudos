@@ -1,6 +1,3 @@
-//Laços de Repetição FOR_EACH - FOR_IN
-
-
 void main(List<String> arguments){
 
 	var numbers = [1, 5, 9, 50, 85, 45, 90, 74];
@@ -19,4 +16,4 @@ void main(List<String> arguments){
 	letters.forEach((element){
 		print(element);	
 	})
-}
+};
