@@ -1,5 +1,3 @@
-//Tipos de Dados String
-
 void main(List<String> arguments){
 String text1 = "Dio";
 var text2 = "Trilha de Flutter e DART na DIO";
@@ -39,5 +37,4 @@ print("Remove espaços");
 print(" dio ". trim());
 print(" dio ". trimLeft());
 print(" dio ". trimRight());
-
-}
+};
