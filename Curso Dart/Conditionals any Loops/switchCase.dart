@@ -1,5 +1,3 @@
-//switchCase
-
 import 'dart:convert';
 import 'dart:io';
 
@@ -42,6 +40,6 @@ void main(List<String> arguments){
 			print("operação inválida!");
 			exit(0);
 	};
-
+	
 	print("O resultado operação é: $result");
-}
+};
