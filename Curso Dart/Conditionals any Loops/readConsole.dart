@@ -1,5 +1,3 @@
-//Lendo Dados do Console
-
 import 'dart:convert';
 import 'dart:io';
 
@@ -22,4 +20,4 @@ void main(List<String> arguments){
 	}else{
 		print("O aluno reprovou, com a nota: $media");
 	};
-}
+};
