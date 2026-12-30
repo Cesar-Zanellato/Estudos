@@ -1,5 +1,3 @@
-//Laço de Repetição While
-
 import 'dart:convert';
 import 'dart:io';
 
@@ -22,4 +20,4 @@ void main(List<String> arguments){
 		line = stdin.readLineSync(encoding: utf8);
 	}	
 	print(accumulator);
-}
+};
