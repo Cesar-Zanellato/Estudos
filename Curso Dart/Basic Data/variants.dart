@@ -1,5 +1,3 @@
-//Tipos de Declaração de Variantes
-
 void main(List<String> arguments){
 String text = "Cesar";
 var text2 = "Cesar";
@@ -15,5 +13,4 @@ var list1= [];
 list1.add("B");
 list1.add(1);
 list1.add(1.2);
-
 }
