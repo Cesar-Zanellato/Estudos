@@ -1,5 +1,3 @@
-//Tipos de Dados Boolean
-
 void main(List<String> arguments){
 var varTrue = true;
 bool varFalse = false;
@@ -9,5 +7,4 @@ print(varFalse);
 print(!varTrue);
 print(!varFalse);
 print(varTrue == varFalse);
-
-}
+};
