@@ -1,5 +1,3 @@
-//Tipos de Dados DateTime
-
 void main(List<String> arguments){
 DateTime data1 = DateTime.now();
 data = DateTime.parse("2022-02-01 00:00:00");
@@ -27,5 +25,4 @@ var data2 = DateTime.parse("2022-02-01 00:00:00");
 print(data1.isAfter(data2));
 print(data1.isBefore(data2));
 print(data1.compareTo(data2));
-
-}
+};
