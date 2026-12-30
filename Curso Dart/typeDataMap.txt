@@ -1,5 +1,3 @@
-//Tipos de Dados Map
-
 void main(List<String> arguments){
 Map<String, dynamic> map1 = Map<String, dynamic>();
 var map = {
@@ -32,5 +30,4 @@ map1.addAll({"Idade": 39});
 map1.addAll({"Casado": true});
 map1.addAll({Nascimento: DateTime(1982, 12, 28)});
 print(map1);
-
-}
+};
