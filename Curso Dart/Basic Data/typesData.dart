@@ -1,5 +1,3 @@
-//Tipos de Dados
-
 void main(List<String> arguments){
 int number1 = 10;
 var number2 = 11;
@@ -29,5 +27,4 @@ print("Converte String para inteiro");
 print(int.parse("10"));
 print(int.parse("teste"));
 print(int.tryParse("teste"));
-
-}
+};
