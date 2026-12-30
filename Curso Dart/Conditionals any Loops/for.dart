@@ -1,5 +1,3 @@
-//Laco de Repetição FOR
-
 import 'dart:convert';
 import 'dart:io';
 
@@ -26,4 +24,4 @@ void main(List<String> arguments){
 		result = result = number; 
 		print("$i - $result");
 	}
-}
+};
