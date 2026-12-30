@@ -1,5 +1,3 @@
-//Tipos de Dados Double
-
 void main(List<String> arguments){
 double number1 = 10.1;
 var number2 = 11.1;
@@ -34,5 +32,4 @@ print("Converte String para double");
 print(double.parse("10"));
 print(double.parse("teste"));
 print(double.tryParse("teste"));
-
-}
+};
