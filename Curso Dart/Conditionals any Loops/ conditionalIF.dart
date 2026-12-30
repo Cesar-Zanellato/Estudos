@@ -1,5 +1,3 @@
-//Condicional IF
-
 void main(List<String> arguments){
 	var prova1 = 8;
 	var prova2 = 5;
@@ -12,4 +10,4 @@ void main(List<String> arguments){
 	}else{
 		print("O aluno reprovou, com a nota: $media");
 	};
-}
+};
